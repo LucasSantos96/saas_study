@@ -200,14 +200,14 @@ const ViewPlan = () => {
           <span>✅</span> Plano excluído com sucesso!
         </div>
       </div>
-      <nav style={{ padding: '1.5rem 0', borderBottom: '1px solid var(--glass-border)', background: 'rgba(10, 10, 15, 0.8)', backdropFilter: 'blur(10px)', position: 'sticky', top: 0, zIndex: 100 }}>
-        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+      <nav style={{ padding: '1rem 0', borderBottom: '1px solid var(--glass-border)', background: 'rgba(15, 23, 42, 0.8)', backdropFilter: 'blur(10px)', position: 'sticky', top: 0, zIndex: 100 }}>
+        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
           <div className="logo" onClick={() => navigate('/dashboard')} style={{ cursor: 'pointer', fontSize: '1.5rem', fontWeight: 800 }}>EduAI</div>
           <div style={{ display: 'flex', gap: '1rem' }}>
-            <button className="btn" onClick={() => navigate('/dashboard')} style={{ background: 'rgba(255,255,255,0.05)', color: 'var(--light)' }}>
+            <button className="btn btn-ghost" onClick={() => navigate('/dashboard')}>
               ← Meus Planos
             </button>
-            <button className="btn" onClick={handleDelete} style={{ background: 'rgba(239, 68, 68, 0.1)', color: '#f87171', border: '1px solid rgba(239, 68, 68, 0.2)' }}>
+            <button className="btn btn-danger-light" onClick={handleDelete}>
               Excluir Plano
             </button>
           </div>
