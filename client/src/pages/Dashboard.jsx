@@ -23,7 +23,7 @@ const Dashboard = () => {
 
   const fetchPlans = async (token) => {
     try {
-      const response = await fetch('http://localhost:5000/api/plans', {
+      const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/plans`, {
         headers: { 'Authorization': `Bearer ${token}` }
       });
       const data = await response.json();
@@ -41,7 +41,7 @@ const Dashboard = () => {
     const token = localStorage.getItem('token');
 
     try {
-      const response = await fetch(`http://localhost:5000/api/plans/${id}`, {
+      const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/plans/${id}`, {
         method: 'DELETE',
         headers: { 'Authorization': `Bearer ${token}` }
       });

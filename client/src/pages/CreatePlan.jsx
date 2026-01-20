@@ -33,7 +33,7 @@ const CreatePlan = () => {
     const timeoutId = setTimeout(() => controller.abort(), 65000); // 65 seconds timeout
 
     try {
-      const response = await fetch('http://localhost:5000/api/plans', {
+      const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/plans`, {
         method: 'POST',
         headers: { 
           'Content-Type': 'application/json',
