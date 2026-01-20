@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+
+# Database
+server/*.sqlite
+*.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
